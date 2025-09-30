@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1759178451 source:c:\users\user\desktop\robobankcalculator\cal.cpp
+	"cal.h"
+	<cmath>
+	<string>
+	<map>
+
+1759178451 c:\users\user\desktop\robobankcalculator\cal.h
+	<string>
+	<map>
+
+1759178451 source:c:\users\user\desktop\robobankledger\cal.cpp
+	"cal.h"
+	<cmath>
+	<string>
+	<map>
+
+1759178451 c:\users\user\desktop\robobankledger\cal.h
+	<string>
+	<map>
+
+1759249364 source:c:\users\user\desktop\robobankledger\function.cpp
+	<iostream>
+	<cstring>
+	"function.h"
+	"cal.h"
+
+1759248739 c:\users\user\desktop\robobankledger\function.h
+
+1759249589 source:c:\users\user\desktop\robobankledger\main.cpp
+	<iostream>
+	<cstring>
+	"function.h"
+	"cal.h"
+
